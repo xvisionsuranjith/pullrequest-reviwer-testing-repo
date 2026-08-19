@@ -1,6 +1,6 @@
 @RestController
 @RequestMapping("/api/posts")
-public class BlogsController {
+public class MyBlogsController {
 
     @Autowired
     private PostsService postService;
@@ -15,8 +15,6 @@ public class BlogsController {
         return postService.getAllPosts();
     }
 }
-
-
 
 @Service
 public class PostsService {
