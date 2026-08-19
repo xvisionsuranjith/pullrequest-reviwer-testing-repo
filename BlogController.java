@@ -1,9 +1,9 @@
 @RestController
 @RequestMapping("/api/posts")
-public class BlogController {
+public class BlogsController {
 
     @Autowired
-    private PostService postService;
+    private PostsService postService;
 
     @PostMapping
     public ResponseEntity<Post> createPost(@RequestBody Post post) {
@@ -19,7 +19,7 @@ public class BlogController {
 
 
 @Service
-public class PostService {
+public class PostsService {
 
     @Autowired
     private PostRepository postRepository;
